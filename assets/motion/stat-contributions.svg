@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 76" width="100%" role="img" aria-label="1,168 contributions in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 76" width="100%" role="img" aria-label="1,171 contributions in the last year">
   <defs>
     <clipPath id="btnClip"><rect x="0.5" y="0.5" width="227" height="75"/></clipPath>
     <linearGradient id="edgeSweep" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -71,7 +71,7 @@
     <circle cx="212" cy="22" r="2.2" fill="#83bec5" class="dot"/>
 
     <!-- Live numeric readout -->
-    <text x="15" y="59" class="f-num" font-size="29" letter-spacing="-0.8" fill="#eef2f4">1,168</text>
+    <text x="15" y="59" class="f-num" font-size="29" letter-spacing="-0.8" fill="#eef2f4">1,171</text>
     <text x="213" y="59" text-anchor="end" class="f-mono" font-size="8.6" letter-spacing="1.1" fill="#6d7d8b">LAST 1Y</text>
   </g>
 </svg>

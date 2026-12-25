@@ -3,11 +3,11 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/princevyas01?tab=overview"><img src="./assets/motion/stat-contributions.svg" alt="1,168 contributions" width="19.2%" /></a>
-  <a href="https://github.com/princevyas01?tab=overview"><img src="./assets/motion/stat-streak.svg" alt="1 day streak" width="19.2%" /></a>
-  <a href="https://github.com/princevyas01?tab=repositories"><img src="./assets/motion/stat-repos.svg" alt="19 repositories" width="19.2%" /></a>
-  <a href="https://github.com/princevyas01?tab=repositories&amp;q=&amp;sort=stargazers"><img src="./assets/motion/stat-stars.svg" alt="6 stars" width="19.2%" /></a>
-  <a href="https://github.com/princevyas01?tab=followers"><img src="./assets/motion/stat-followers.svg" alt="2 followers" width="19.2%" /></a>
+  <a href="https://github.com/princevyas01?tab=overview"><img src="./assets/motion/stat-contributions.svg" alt="Contributions in the last year" width="19.2%" /></a>
+  <a href="https://github.com/princevyas01?tab=overview"><img src="./assets/motion/stat-streak.svg" alt="Current contribution streak" width="19.2%" /></a>
+  <a href="https://github.com/princevyas01?tab=repositories"><img src="./assets/motion/stat-repos.svg" alt="Public repositories" width="19.2%" /></a>
+  <a href="https://github.com/princevyas01?tab=repositories&amp;q=&amp;sort=stargazers"><img src="./assets/motion/stat-stars.svg" alt="Stars across own repositories" width="19.2%" /></a>
+  <a href="https://github.com/princevyas01?tab=followers"><img src="./assets/motion/stat-followers.svg" alt="GitHub followers" width="19.2%" /></a>
 </p>
 
 <img src="./assets/motion/rule.svg" alt="" width="100%" />

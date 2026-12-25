@@ -2,11 +2,16 @@ name: Update Live Stat Buttons
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+      - feat/animated-profile
+
+concurrency:
+  group: live-stats
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -33,4 +38,4 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add data/github-stats.json assets/motion/stat-*.svg
-          git diff --cached --quiet || (git commit -m "chore: update live GitHub stat buttons" && git push)
+          git diff --cached --quiet || (git commit -m "chore: update live GitHub stat buttons [skip ci]" && git push)
