@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORBIT 07 — Animated Profile Preview (&lt;img&gt; mode)</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #0d1117;
+      color: #c9d1d9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    @media (max-width: 480px) {
+      body { padding: 0; }
+      main { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="https://princevyas.vercel.app">
+      <img src="./assets/motion/hero.svg" alt="Prince Vyas — Software Engineering, Applied AI, and Real-Time 3D Web. MMCOE, Pune." />
+    </a>
+    <img src="./assets/motion/rule.svg" alt="" />
+    <img src="./assets/motion/skill-atlas.svg" alt="Skill atlas: rotating concentric orbital rings and sequential highlight bands." />
+    <img src="./assets/motion/rule.svg" alt="" />
+    <img src="./assets/motion/benchmarks.svg" alt="Verified benchmarks: FarmWatch AI, LSTM v3, and audited verification metrics." />
+    <img src="./assets/motion/rule.svg" alt="" />
+    <img src="./assets/motion/footer.svg" alt="Prince Vyas — transmission waveform over planetary limb." />
+  </main>
+</body>
+</html>

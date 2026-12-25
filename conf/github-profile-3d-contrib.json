@@ -1,0 +1,36 @@
+[
+  {
+    "type": "normal",
+    "fileName": "orbit07-dark.svg",
+    "backgroundColor": "#070b12",
+    "foregroundColor": "#eef2f4",
+    "strongColor": "#eef2f4",
+    "weakColor": "#1c2a36",
+    "radarColor": "#d98d5e",
+    "growingAnimation": true,
+    "contribColors": [
+      "#0f1722",
+      "#21404a",
+      "#467882",
+      "#83bec5",
+      "#d98d5e"
+    ]
+  },
+  {
+    "type": "normal",
+    "fileName": "orbit07-light.svg",
+    "backgroundColor": "#ffffff",
+    "foregroundColor": "#0e1721",
+    "strongColor": "#0e1721",
+    "weakColor": "#d8e1e8",
+    "radarColor": "#b96b3d",
+    "growingAnimation": true,
+    "contribColors": [
+      "#edf2f5",
+      "#c1dade",
+      "#83bec5",
+      "#3c7983",
+      "#b96b3d"
+    ]
+  }
+]
