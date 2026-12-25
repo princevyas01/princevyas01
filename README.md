@@ -9,6 +9,14 @@
 </a>
 
 <p align="center">
+  <a href="https://github.com/princevyas01?tab=overview"><img src="./assets/motion/stat-contributions.svg" alt="Contributions in the last year" width="19.2%" /></a>
+  <a href="https://github.com/princevyas01?tab=overview"><img src="./assets/motion/stat-streak.svg" alt="Current contribution streak" width="19.2%" /></a>
+  <a href="https://github.com/princevyas01?tab=repositories"><img src="./assets/motion/stat-repos.svg" alt="Public repositories" width="19.2%" /></a>
+  <a href="https://github.com/princevyas01?tab=repositories&amp;q=&amp;sort=stargazers"><img src="./assets/motion/stat-stars.svg" alt="Stars across own non-fork repositories" width="19.2%" /></a>
+  <a href="https://github.com/princevyas01?tab=followers"><img src="./assets/motion/stat-followers.svg" alt="GitHub followers" width="19.2%" /></a>
+</p>
+
+<p align="center">
   <sub>
     <a href="#01--overview"><code>01</code> Overview</a> &nbsp;&middot;&nbsp;
     <a href="#02--selected-work"><code>02</code> Selected Work</a> &nbsp;&middot;&nbsp;

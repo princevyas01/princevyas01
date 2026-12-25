@@ -1,0 +1,36 @@
+name: Update Live Stat Buttons
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch GitHub stats and redraw animated SVG buttons
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: python scripts/build_live_buttons.py --username "${{ github.repository_owner }}"
+
+      - name: Commit updated buttons if changed
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add data/github-stats.json assets/motion/stat-*.svg
+          git diff --cached --quiet || (git commit -m "chore: update live GitHub stat buttons" && git push)

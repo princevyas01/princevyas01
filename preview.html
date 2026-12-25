@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ORBIT 07 — Animated Profile Preview (&lt;img&gt; mode)</title>
+  <title>ORBIT 07 — Animated Profile + Live Buttons Preview (&lt;img&gt; mode)</title>
   <style>
     body {
       margin: 0;
@@ -17,16 +17,26 @@
       margin: 0 auto;
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 18px;
     }
     img {
       display: block;
       width: 100%;
       height: auto;
     }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+    }
+    .stats-row a { display: block; }
     @media (max-width: 480px) {
-      body { padding: 0; }
+      body { padding: 8px; }
       main { gap: 12px; }
+      .stats-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
     }
   </style>
 </head>
@@ -35,6 +45,13 @@
     <a href="https://princevyas.vercel.app">
       <img src="./assets/motion/hero.svg" alt="Prince Vyas — Software Engineering, Applied AI, and Real-Time 3D Web. MMCOE, Pune." />
     </a>
+    <div class="stats-row">
+      <a href="https://github.com/princevyas01?tab=overview"><img src="./assets/motion/stat-contributions.svg" alt="Contributions in the last year" /></a>
+      <a href="https://github.com/princevyas01?tab=overview"><img src="./assets/motion/stat-streak.svg" alt="Current contribution streak" /></a>
+      <a href="https://github.com/princevyas01?tab=repositories"><img src="./assets/motion/stat-repos.svg" alt="Public repositories" /></a>
+      <a href="https://github.com/princevyas01?tab=repositories&amp;q=&amp;sort=stargazers"><img src="./assets/motion/stat-stars.svg" alt="Stars across own non-fork repositories" /></a>
+      <a href="https://github.com/princevyas01?tab=followers"><img src="./assets/motion/stat-followers.svg" alt="GitHub followers" /></a>
+    </div>
     <img src="./assets/motion/rule.svg" alt="" />
     <img src="./assets/motion/skill-atlas.svg" alt="Skill atlas: rotating concentric orbital rings and sequential highlight bands." />
     <img src="./assets/motion/rule.svg" alt="" />

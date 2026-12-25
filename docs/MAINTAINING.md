@@ -6,6 +6,7 @@ Developer notes moved out of `README.md` so the public profile stays focused as 
 
 The contribution terrain and snake animations are generated inside this repository via scheduled GitHub Actions so profile rendering does not depend on paused third-party Vercel instances or shared API rate limits:
 
+- **Live stat buttons (`.github/workflows/live-stats.yml`):** Runs every 6 hours (`cron: "0 */6 * * *"`), queries the official GitHub GraphQL API (Python stdlib only — zero `pip install` needed), writes `data/github-stats.json`, and redraws `assets/motion/stat-*.svg` using pre-subsetted fonts in `scripts/embedded_fonts.py`. Works out of the box with `GITHUB_TOKEN` for public stats; optionally add a `STATS_TOKEN` secret (`read:user`) to include private contributions.
 - **3D contribution terrain (`.github/workflows/profile-3d.yml`):** Uses `yoshi389111/github-profile-3d-contrib@latest` with `SETTING_JSON: conf/github-profile-3d-contrib.json`, outputting `profile-3d-contrib/orbit07-dark.svg` and `profile-3d-contrib/orbit07-light.svg`.
 - **Contribution snake (`.github/workflows/snake.yml`):** Uses `Platane/snk/svg-only@v3` pushing `github-snake.svg` (light) and `github-snake-dark.svg` (dark) to the `output` branch in `ORBIT 07` colors.
 
